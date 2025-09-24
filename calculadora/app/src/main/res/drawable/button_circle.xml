@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval"
+    >
+
+    <!-- Color de fondo -->
+    <solid
+        android:color="#4b424f">
+
+    </solid>
+    <!-- Bordes redondeados (radio muy alto = círculo) -->
+    <corners android:radius="360dp" />
+
+    <!-- Borde opcional -->
+    <stroke
+        android:width="2dp"
+        >
+
+    </stroke>
+</shape>
